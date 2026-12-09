@@ -144,6 +144,16 @@ footer h3{color:#fff}
   .issue,.phase,.box{break-inside:avoid}
   .site-frame{position:static}
 }
+
+/* Proposed UI preview */
+#ui-proposal{scroll-margin-top:65px}
+.ui-preview{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);box-shadow:0 10px 30px rgba(16,49,51,.10)}
+.ui-preview-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 18px;background:var(--ink);color:#cfe0dc;font-size:14px}
+.ui-preview-bar a{display:inline-block;background:var(--cu);color:#fff;text-decoration:none;padding:7px 16px;border-radius:8px;font-weight:600}
+.ui-preview-bar a:hover,.ui-preview-bar a:focus-visible{background:#874e39}
+.ui-preview iframe{display:block;width:100%;height:80vh;min-height:500px;max-height:900px;border:0;background:#fff}
+.ui-preview-note{font-size:13px;color:var(--mute);margin:12px 0 0}
+@media print{.ui-preview iframe{display:none}.ui-preview-bar{background:#fff;color:var(--ink)}}
 </style>
 </head>
 <body>
@@ -176,6 +186,7 @@ footer h3{color:#fff}
   <a href="#website">وب‌سایت (UI/UX)</a>
   <a href="#roadmap">رهنگاشت پیشنهادی</a>
   <a href="#kpi">شاخص‌ها</a>
+  <a href="#ui-proposal">UI پیشنهادی</a>
 </div></nav>
 
 <!-- SUMMARY -->
@@ -437,6 +448,18 @@ footer h3{color:#fff}
   <div class="quote-box" style="margin-top:28px">
     <b>پیشنهاد نهایی مشاور:</b> قبل از اجرای سایت و چاپ ست اداری، <b>فاز ۰ و ۱</b> انجام شود. اصلاح سیستم بصری بعد از چاپ و انتشار، چند برابر پرهزینه‌تر است. هویت بصری فعلی پایه خوبی است؛ کافی است با یک استراتژی روشن و پیام «مهارت ← اشتغال» کامل شود تا به یک برند قابل اعتماد در بازار آموزش مهارتی تبدیل شود.
   </div>
+</div></section>
+
+
+<!-- Proposed UI -->
+<section id="ui-proposal"><div class="wrap">
+  <h2><small>۰۹ — کانسپت طراحی رابط کاربری</small>UI پیشنهادی</h2>
+  <p class="sub">طرح پیشنهادی صفحه اصلی وب‌سایت نسل مهر، تهیه‌شده توسط تیم مشاوره مارکتینگ رهنگاشت. این پیش‌نمایش تعاملی، ساختار و تجربه کاربری پیشنهادی را در ادامه تحلیل نشان می‌دهد.</p>
+  <div class="ui-preview">
+    <div class="ui-preview-bar"><span>پیش‌نمایش تعاملی طرح پیشنهادی نسل مهر</span><a href="./nasle-mehr-ui-concept.html" target="_blank" rel="noopener noreferrer">مشاهده در صفحه کامل ↗</a></div>
+    <iframe src="./nasle-mehr-ui-concept.html" title="طرح پیشنهادی رابط کاربری وب‌سایت نسل مهر" loading="lazy" sandbox="allow-scripts"></iframe>
+  </div>
+  <p class="ui-preview-note">برای دیدن همه بخش‌های طرح، داخل پیش‌نمایش اسکرول کنید یا آن را در صفحه کامل باز کنید. دکمه «نمایش یادداشت‌های مشاور» در طرح قابل استفاده است. تصاویر، اعداد و نقل‌قول‌ها نمونه هستند؛ فرم‌ها نمایشی‌اند و اطلاعاتی ارسال نمی‌کنند.</p>
 </div></section>
 
 <footer><div class="wrap grid2">
